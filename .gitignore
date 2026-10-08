@@ -1,0 +1,40 @@
+#AWS credentials and config files
+.aws/credentials
+config
+*.pem
+
+#Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+#Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+#Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+#Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+#Testing 
+.pytest_cache/
+.coverage
+htmlcov/
+
+#IDE and editor files
+.vscode/
+.idea/
+
+#OS generated files
+.DS_Store
+
+#Logs
+*.log
