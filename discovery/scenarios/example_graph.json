@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "source": "synthetic_test_fixture",
+  "resources": [
+    {"type": "RouteTable", "id": "rt-example"},
+    {"type": "Subnet", "id": "subnet-example"},
+    {"type": "SecurityGroup", "id": "sg-example"},
+    {"type": "NetworkInterface", "id": "eni-example"},
+    {"type": "EC2Instance", "id": "i-example"}
+  ],
+  "dependencies": [
+    {"source": "rt-example", "source_type": "RouteTable", "target": "subnet-example", "target_type": "Subnet", "relationship": "associated_with", "evidence_source": "synthetic_test_fixture", "confidence": "assumed"},
+    {"source": "i-example", "source_type": "EC2Instance", "target": "subnet-example", "target_type": "Subnet", "relationship": "runs_in", "evidence_source": "synthetic_test_fixture", "confidence": "assumed"},
+    {"source": "sg-example", "source_type": "SecurityGroup", "target": "eni-example", "target_type": "NetworkInterface", "relationship": "attached_to", "evidence_source": "synthetic_test_fixture", "confidence": "assumed"},
+    {"source": "eni-example", "source_type": "NetworkInterface", "target": "sg-example", "target_type": "SecurityGroup", "relationship": "protected_by", "evidence_source": "synthetic_test_fixture", "confidence": "assumed"},
+    {"source": "i-example", "source_type": "EC2Instance", "target": "sg-example", "target_type": "SecurityGroup", "relationship": "protected_by", "evidence_source": "synthetic_test_fixture", "confidence": "assumed"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "scenario_id": "EXAMPLE-ROUTE-CONFIG-CHANGE",
+  "scenario_type": "configuration_change",
+  "event_type": "route_table_change",
+  "target_resource": {"resource_type": "RouteTable", "resource_id": "rt-example"},
+  "evidence": {"fixture": "example_graph.json"},
+  "assumptions": ["The route table configuration is hypothetically changed."],
+  "expected_impact_category": "network_connectivity",
+  "synthetic": true
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "scenario_id": "EXAMPLE-SECURITY-GROUP-EXPOSURE",
+  "scenario_type": "security",
+  "event_type": "security_group_ingress_exposure",
+  "target_resource": {"resource_type": "SecurityGroup", "resource_id": "sg-example"},
+  "evidence": {"source": "synthetic fixture", "rule": {"protocol": "tcp", "port": 22, "source": "0.0.0.0/0"}},
+  "assumptions": ["The example ingress rule is assumed present for this offline scenario only."],
+  "expected_impact_category": "security_exposure",
+  "severity": "HIGH",
+  "synthetic": true
+}

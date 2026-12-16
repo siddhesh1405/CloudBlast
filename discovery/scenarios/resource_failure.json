@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "scenario_id": "EXAMPLE-SUBNET-FAILURE",
+  "scenario_type": "resource_failure",
+  "event_type": "subnet_unavailable",
+  "target_resource": {"resource_type": "Subnet", "resource_id": "subnet-example"},
+  "evidence": {"fixture": "example_graph.json"},
+  "assumptions": ["The subnet is assumed unavailable for this offline scenario only."],
+  "expected_impact_category": "reliability",
+  "synthetic": true
+}

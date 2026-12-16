@@ -1,0 +1,1 @@
+"""CloudBlast detection contracts."""

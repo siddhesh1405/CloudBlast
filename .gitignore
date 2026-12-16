@@ -38,3 +38,9 @@ htmlcov/
 
 #Logs
 *.log
+
+# Local dependencies and generated scan data
+node_modules/
+.aws/
+discovery/monitoring/reports/
+discovery/monitoring/demo/
